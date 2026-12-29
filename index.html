@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0A1F3C" />
+    <meta name="description" content="EVA — Shop Smart .. Live Better. Memberships, wallet and smart shopping." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>EVA — Shop Smart .. Live Better</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+    /* Ciao bridge. Screenshot capture for thumbnail generation */
+    if(window.parent!==window){var _h2c=null;async function loadH2C(){if(_h2c)return _h2c;var urls=["https://esm.sh/html2canvas@1.4.1","https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/+esm","https://unpkg.com/html2canvas@1.4.1/dist/html2canvas.esm.js"];for(var i=0;i<urls.length;i++){try{var m=await import(urls[i]);_h2c=m.default||m;return _h2c}catch(x){}}throw new Error("Failed to load html2canvas")}loadH2C();window.addEventListener("message",async e=>{if(e.data?.type!=="ciao:request-screenshot")return;try{const d=document,t=d.createElement("div");d.body.appendChild(t);const S=[],re=/ok(?:lab|lch)([^()]*(?:([^()]*)[^()]*)*)/gi;for(const s of d.styleSheets){try{for(let i=0;i<s.cssRules.length;i++){const r=s.cssRules[i];if(!r.style)continue;for(let j=0;j<r.style.length;j++){const p=r.style[j],v=r.style.getPropertyValue(p);if(re.test(v)){re.lastIndex=0;const w=v.replace(re,m=>{t.style.color=m;const c=getComputedStyle(t).color;t.style.color="";return c||m});S.push({s:r.style,p,v});r.style.setProperty(p,w)}}}}catch{}}t.remove();const h=await loadH2C();const c=await h(d.documentElement,{useCORS:true,scale:1,width:d.documentElement.scrollWidth,height:Math.min(d.documentElement.scrollHeight,900),backgroundColor:null});for(const{s,p,v}of S)s.setProperty(p,v);window.parent.postMessage({type:"ciao:screenshot-captured",payload:{dataUrl:c.toDataURL("image/webp",0.85)}},"*")}catch(err){console.warn("[ciao] Screenshot failed:",err);window.parent.postMessage({type:"ciao:screenshot-failed",payload:{error:(err&&err.message)||"Screenshot capture failed"}},"*")}})}
+    </script>
+  </body>
+</html>
